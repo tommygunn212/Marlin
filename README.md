@@ -1,14 +1,23 @@
+<p align="center"><img src="buildroot/share/pixmaps/logo/marlin-250.png" width="160" alt="Marlin"></p>
+
 # Marlin 3D Printer Firmware
 
-![GitHub](https://img.shields.io/github/license/marlinfirmware/marlin.svg)
-![GitHub contributors](https://img.shields.io/github/contributors/marlinfirmware/marlin.svg)
-![GitHub Release Date](https://img.shields.io/github/release-date/marlinfirmware/marlin.svg)
-[![Build Status](https://github.com/MarlinFirmware/Marlin/workflows/CI/badge.svg?branch=bugfix-2.0.x)](https://github.com/MarlinFirmware/Marlin/actions)
+**Personal fork · 2.0.x** · [Upstream project](https://github.com/MarlinFirmware/Marlin) · [Configuration notes](config/README.md) · [License](LICENSE)
 
-<img align="right" width=175 src="buildroot/share/pixmaps/logo/marlin-250.png" />
+This repository holds a snapshot of Marlin firmware. For current releases, supported hardware and upstream contributions, start with [MarlinFirmware/Marlin](https://github.com/MarlinFirmware/Marlin). The original project notes and contributor credits follow below.
 
-Additional documentation can be found at the [Marlin Home Page](http://marlinfw.org/).
-Please let us know if Marlin misbehaves in any way. Volunteers are standing by!
+## Find your way around this fork
+
+| File | What it covers |
+| --- | --- |
+| [Configuration.h](Marlin/Configuration.h) | Machine settings, board selection and basic options |
+| [Configuration_adv.h](Marlin/Configuration_adv.h) | Advanced firmware features |
+| [platformio.ini](platformio.ini) | Build environments and project configuration |
+| [Firmware source](Marlin/src/) | Implementation of motion, hardware support and printer features |
+
+This fork has no documented printer-specific validation in this guide. Check the exact board and machine configuration before considering a build for your own hardware.
+
+---
 
 ## Marlin 2.0
 
