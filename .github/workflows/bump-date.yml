@@ -9,15 +9,20 @@ on:
   schedule:
     - cron: '0 0 * * *'
 
+permissions: {}
+
 jobs:
   bump_date:
+    if: github.repository == 'MarlinFirmware/Marlin'
+    permissions:
+      contents: write
 
     runs-on: ubuntu-latest
 
     steps:
 
     - name: Check out bugfix-2.0.x
-      uses: actions/checkout@v2
+      uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       with:
         ref: bugfix-2.0.x
 

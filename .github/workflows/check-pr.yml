@@ -12,16 +12,11 @@ on:
     - 1.1.x
     - 2.0.x
 
+permissions: {}
+
 jobs:
   bad_target:
-
-    name: PR Bad Target
     runs-on: ubuntu-latest
-
     steps:
-      - uses: actions/checkout@v1
-      - uses: harupy/comment-on-pr@master
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          filename: bad-target.md
+      - name: Explain branch policy in the job summary
+        run: echo "For upstream Marlin changes, review the contribution guidelines and target a development branch." >> "$GITHUB_STEP_SUMMARY"
